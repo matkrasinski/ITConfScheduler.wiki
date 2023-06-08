@@ -18,6 +18,7 @@
 - Username and password to your database `username`, `password`
 
 - There are two fields responsible for the application to work correctly, which are `key` and `maxSize`. First one grants access to the organizer of the conference to specific resources, such as statistics from lectures and displaying all registered users. The second one stands for the maximum lecture capacity.   
+- Example `application.yaml` file should look like this:
 
 ![image](https://github.com/matkrasinski/ITConfScheduler/assets/101408187/a8da8e7e-4d74-497a-98c6-7a237074e4c5)
 
