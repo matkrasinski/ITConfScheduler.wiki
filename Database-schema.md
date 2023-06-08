@@ -5,7 +5,7 @@ Schema consists of 4 tables which are: `Users`, `Reservations`, `Lectures`, `Con
 
 ![image](https://github.com/matkrasinski/ITConfScheduler/assets/101408187/5d627175-8ce6-46db-a3f6-663e6bc64555)
 
-## Note
+## Notes
 
 Default database contains only one conference that starts at October 10 2023. 
 This conference has 9 predefined lectures that are grouped into 3 themes:
