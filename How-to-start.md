@@ -27,7 +27,7 @@
 
 ***
 
-## Note
+## Notes
 - The application should be running on port 8080
 
 
